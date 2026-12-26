@@ -18,3 +18,11 @@ Lavirint 8x8 sa teleportom i 8 akcija, u kom se izabrana akcija izvršava sa ver
 ## Pokretanje
 
 Notebookovi rade u Google Colabu bez dodatnih instalacija (Runtime → Run all). Lokalno su potrebni Python 3.10+, `numpy` i `matplotlib`. Rezultati su već sačuvani u notebookovima.
+
+
+## Kreatori
+
+Zarić Đorđe RA 44/2023
+Sir Niggamus Jr RA 45/2023
+Lukić Nikola RA 47/2023
+Vignjević Strahinja RA 56/2023
