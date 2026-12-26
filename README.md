@@ -22,7 +22,7 @@ Notebookovi rade u Google Colabu bez dodatnih instalacija (Runtime → Run all).
 
 ## Kreatori
 
-Zarić Đorđe RA 44/2023
+Zarić Đorđe (poznatiji kao Đoka Đamija) RA 44/2023
 Sir Niggamus Jr RA 45/2023
 Lukić Nikola RA 47/2023
 Vignjević Strahinja RA 56/2023
